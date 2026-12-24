@@ -140,9 +140,30 @@
         { role: 'Event Chairman', org: 'MAKRAB 2026, UKM KMHD KMUP', period: '2026', desc: 'Led the organizing committee for the annual gathering strengthening member solidarity and teamwork.' }
       ],
       projects: [
-        { t: 'Coffee Shop Web App', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'], img: '', url: '', mockup: 'coffeeApp', d: 'Dynamic web app for product catalog management, ordering, and relational database storage.', p: ['Product catalog and dynamic ordering workflow', 'MVC architecture for clean, maintainable backend logic', 'Version control and collaboration with Git & GitHub'] },
-        { t: 'Cinema Management System', r: 'Desktop Developer', tech: ['Java', 'JavaFX'], img: '', url: '', mockup: 'cinemaApp', d: 'Interactive desktop system for film scheduling, seat selection, and ticket pricing.', p: ['Interactive seat picker and ticket pricing logic', 'Film scheduling structured with OOP principles', 'Clean graphical user interface built with JavaFX'] },
-        { t: 'Coffee Shop Website', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'], img: '', url: '', mockup: 'coffeeWeb', d: 'Responsive coffee shop showcase website built from scratch for desktop and mobile.', p: ['Interactive menu display using semantic HTML5, CSS3 & JS', 'Responsive navigation across desktop and mobile screens'] }
+        {
+          t: 'Coffee Shop Web App', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'],
+          img: 'assets/images/coffee-app-1.jpg',
+          images: ['assets/images/coffee-app-1.jpg', 'assets/images/coffee-app-2.jpg', 'assets/images/coffee-app-3.jpg'],
+          url: '', mockup: 'coffeeApp',
+          d: 'Dynamic web app for product catalog management, ordering, and relational database storage.',
+          p: ['Product catalog and dynamic ordering workflow', 'MVC architecture for clean, maintainable backend logic', 'Version control and collaboration with Git & GitHub']
+        },
+        {
+          t: 'Cinema Management System', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
+          img: 'assets/images/cinema-app-1.jpg',
+          images: ['assets/images/cinema-app-1.jpg', 'assets/images/cinema-app-2.jpg'],
+          url: '', mockup: 'cinemaApp',
+          d: 'Interactive desktop system for film scheduling, seat selection, and ticket pricing.',
+          p: ['Interactive seat picker and ticket pricing logic', 'Film scheduling structured with OOP principles', 'Clean graphical user interface built with JavaFX']
+        },
+        {
+          t: 'Coffee Shop Website', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
+          img: 'assets/images/coffee-web-1.jpg',
+          images: ['assets/images/coffee-web-1.jpg', 'assets/images/coffee-web-2.jpg'],
+          url: '', mockup: 'coffeeWeb',
+          d: 'Responsive coffee shop showcase website built from scratch for desktop and mobile.',
+          p: ['Interactive menu display using semantic HTML5, CSS3 & JS', 'Responsive navigation across desktop and mobile screens']
+        }
       ],
       skills: [
         { name: 'Programming Languages', icon: '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>', items: ['PHP', 'Java', 'JavaScript (ES6+)', 'SQL', 'HTML5', 'CSS3', 'C++'] },
@@ -156,10 +177,11 @@
         { tag: 'Annual Event', role: 'Event Chairman', org: 'MAKRAB 2026, UKM KMHD KMUP', period: '2026', desc: 'Directed annual gathering focused on member bonding and solidarity.' }
       ],
       polaroids: [
-        { title: 'Teaching Asst.', sub: '100+ Students', code: 'DSA & OOP', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-5deg', off: '10px' },
-        { title: 'IMATIKA 2026', sub: 'Vice Chairman', code: 'LEADERSHIP', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
-        { title: 'Techno IT 2026', sub: 'Project Leader', code: 'FLAGSHIP', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '14px' },
-        { title: 'PKKMB 2026', sub: 'Event Coordinator', code: 'CAMPUS', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '4deg', off: '-4px' }
+        { title: 'Teaching Asst.', sub: '100+ Students', code: 'DSA & OOP', img: 'assets/images/polaroid-1.jpg', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-5deg', off: '10px' },
+        { title: 'IMATIKA 2026', sub: 'Vice Chairman', code: 'LEADERSHIP', img: 'assets/images/polaroid-2.jpg', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
+        { title: 'Techno IT 2026', sub: 'Project Leader', code: 'FLAGSHIP', img: 'assets/images/polaroid-3.jpg', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '14px' },
+        { title: 'PKKMB 2026', sub: 'Event Coordinator', code: 'CAMPUS', img: 'assets/images/polaroid-4.jpg', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '4deg', off: '-4px' },
+        { title: 'MAKRAB 2026', sub: 'Event Chairman', code: 'GATHERING', img: 'assets/images/polaroid-5.jpg', bg: 'linear-gradient(135deg,#6d28d9,#1e1b4b)', rot: '-3deg', off: '8px' }
       ]
     },
     id: {
@@ -204,9 +226,30 @@
         { role: 'Ketua Pelaksana', org: 'MAKRAB 2026, UKM KMHD KMUP', period: '2026', desc: 'Memimpin panitia malam keakraban tahunan untuk mempererat solidaritas anggota organisasi.' }
       ],
       projects: [
-        { t: 'Aplikasi Web Coffee Shop', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'], img: '', url: '', mockup: 'coffeeApp', d: 'Aplikasi web dinamis untuk katalog produk, pemesanan, dan basis data relasional.', p: ['Katalog produk dan sistem pemesanan dinamis', 'Arsitektur MVC agar logika backend terstruktur dan rapi', 'Version control dan kolaborasi menggunakan Git & GitHub'] },
-        { t: 'Sistem Manajemen Bioskop', r: 'Desktop Developer', tech: ['Java', 'JavaFX'], img: '', url: '', mockup: 'cinemaApp', d: 'Aplikasi desktop interaktif untuk jadwal film, pemilihan kursi, dan harga tiket.', p: ['Pemilihan kursi interaktif dan kalkulasi harga tiket', 'Penjadwalan film dengan prinsip OOP', 'Antarmuka grafis desktop yang rapi menggunakan JavaFX'] },
-        { t: 'Website Coffee Shop', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'], img: '', url: '', mockup: 'coffeeWeb', d: 'Website coffee shop responsif dari awal untuk desktop maupun perangkat mobile.', p: ['Menu interaktif dengan HTML5 semantik, CSS3, dan JavaScript', 'Navigasi responsif untuk berbagai ukuran layar'] }
+        {
+          t: 'Aplikasi Web Coffee Shop', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'],
+          img: 'assets/images/coffee-app-1.jpg',
+          images: ['assets/images/coffee-app-1.jpg', 'assets/images/coffee-app-2.jpg', 'assets/images/coffee-app-3.jpg'],
+          url: '', mockup: 'coffeeApp',
+          d: 'Aplikasi web dinamis untuk katalog produk, pemesanan, dan basis data relasional.',
+          p: ['Katalog produk dan sistem pemesanan dinamis', 'Arsitektur MVC agar logika backend terstruktur dan rapi', 'Version control dan kolaborasi menggunakan Git & GitHub']
+        },
+        {
+          t: 'Sistem Manajemen Bioskop', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
+          img: 'assets/images/cinema-app-1.jpg',
+          images: ['assets/images/cinema-app-1.jpg', 'assets/images/cinema-app-2.jpg'],
+          url: '', mockup: 'cinemaApp',
+          d: 'Aplikasi desktop interaktif untuk jadwal film, pemilihan kursi, dan harga tiket.',
+          p: ['Pemilihan kursi interaktif dan kalkulasi harga tiket', 'Penjadwalan film dengan prinsip OOP', 'Antarmuka grafis desktop yang rapi menggunakan JavaFX']
+        },
+        {
+          t: 'Website Coffee Shop', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
+          img: 'assets/images/coffee-web-1.jpg',
+          images: ['assets/images/coffee-web-1.jpg', 'assets/images/coffee-web-2.jpg'],
+          url: '', mockup: 'coffeeWeb',
+          d: 'Website coffee shop responsif dari awal untuk desktop maupun perangkat mobile.',
+          p: ['Menu interaktif dengan HTML5 semantik, CSS3, dan JavaScript', 'Navigasi responsif untuk berbagai ukuran layar']
+        }
       ],
       skills: [
         { name: 'Bahasa Pemrograman', icon: '<polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/>', items: ['PHP', 'Java', 'JavaScript (ES6+)', 'SQL', 'HTML5', 'CSS3', 'C++'] },
@@ -220,10 +263,11 @@
         { tag: 'Tahunan', role: 'Ketua Pelaksana', org: 'MAKRAB 2026, UKM KMHD KMUP', period: '2026', desc: 'Memimpin kegiatan malam keakraban untuk mempererat solidaritas anggota.' }
       ],
       polaroids: [
-        { title: 'Asisten Praktikum', sub: '100+ Mahasiswa', code: 'DSA & OOP', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-5deg', off: '10px' },
-        { title: 'IMATIKA 2026', sub: 'Wakil Ketua', code: 'ORGANISASI', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
-        { title: 'Techno IT 2026', sub: 'Ketua Pelaksana', code: 'UNGGULAN', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '14px' },
-        { title: 'PKKMB 2026', sub: 'Koordinator Acara', code: 'KAMPUS', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '4deg', off: '-4px' }
+        { title: 'Asisten Praktikum', sub: '100+ Mahasiswa', code: 'DSA & OOP', img: 'assets/images/polaroid-1.jpg', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-5deg', off: '10px' },
+        { title: 'IMATIKA 2026', sub: 'Wakil Ketua', code: 'ORGANISASI', img: 'assets/images/polaroid-2.jpg', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
+        { title: 'Techno IT 2026', sub: 'Ketua Pelaksana', code: 'UNGGULAN', img: 'assets/images/polaroid-3.jpg', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '14px' },
+        { title: 'PKKMB 2026', sub: 'Koordinator Acara', code: 'KAMPUS', img: 'assets/images/polaroid-4.jpg', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '4deg', off: '-4px' },
+        { title: 'MAKRAB 2026', sub: 'Ketua Pelaksana', code: 'TAHUNAN', img: 'assets/images/polaroid-5.jpg', bg: 'linear-gradient(135deg,#6d28d9,#1e1b4b)', rot: '-3deg', off: '8px' }
       ]
     }
   };
@@ -279,7 +323,9 @@
     stage.innerHTML = data[lang].polaroids.map((item) => `
       <figure class="polaroid" style="--rot:${item.rot};--off:${item.off}">
         <div class="polaroid-art" style="background:${item.bg}">
-          <span>${item.code}</span>
+          ${item.img
+            ? `<img src="${item.img}" alt="${item.title}" style="width:100%;height:100%;object-fit:cover;display:block;">`
+            : `<span>${item.code}</span>`}
         </div>
         <figcaption>
           <strong>${item.title}</strong>
@@ -562,17 +608,57 @@
     });
   });
 
-  // Project details modal
+  // Project details modal + Image Slider
   const modal = $('#modal');
   const modalBody = $('#modalBody');
+
+  function setupModalSlider(slides) {
+    if (!slides || slides.length <= 1) return;
+    let current = 0;
+    const imgEl = modalBody.querySelector('.slider-img');
+    const counterEl = modalBody.querySelector('.slider-counter');
+    const dots = $$('.slider-dot', modalBody);
+
+    function goTo(index) {
+      current = (index + slides.length) % slides.length;
+      imgEl.src = slides[current];
+      if (counterEl) counterEl.textContent = `${current + 1} / ${slides.length}`;
+      dots.forEach((d, i) => d.classList.toggle('is-active', i === current));
+    }
+
+    const prevBtn = modalBody.querySelector('.slider-prev');
+    const nextBtn = modalBody.querySelector('.slider-next');
+    if (prevBtn) prevBtn.addEventListener('click', () => goTo(current - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => goTo(current + 1));
+    dots.forEach((d, i) => d.addEventListener('click', () => goTo(i)));
+  }
+
   $('#panel').addEventListener('click', (e) => {
     const trigger = e.target.closest('[data-project]');
     if (!trigger) return;
     const p = data[lang].projects[Number(trigger.dataset.project)];
     if (!p) return;
     const t = data[lang].ui;
+    const slides = (p.images && p.images.length) ? p.images : (p.img ? [p.img] : []);
+
+    const previewMarkup = slides.length > 0
+      ? `
+        <div class="modal-slider">
+          <img src="${slides[0]}" alt="${p.t}" class="slider-img">
+          ${slides.length > 1 ? `
+            <button type="button" class="slider-btn slider-prev" aria-label="Previous image">‹</button>
+            <button type="button" class="slider-btn slider-next" aria-label="Next image">›</button>
+            <span class="slider-counter">1 / ${slides.length}</span>
+            <div class="slider-dots">
+              ${slides.map((_, idx) => `<button type="button" class="slider-dot ${idx === 0 ? 'is-active' : ''}" aria-label="Image ${idx + 1}"></button>`).join('')}
+            </div>
+          ` : ''}
+        </div>
+      `
+      : previewHtml(p);
+
     modalBody.innerHTML = `
-      <div class="modal-preview">${previewHtml(p)}</div>
+      <div class="modal-preview">${previewMarkup}</div>
       <div class="modal-content">
         <span class="p-role">${p.r}</span>
         <h3>${p.t}</h3>
@@ -588,11 +674,11 @@
         </div>
       </div>
     `;
+    setupModalSlider(slides);
     modal.showModal();
   });
   $('.modal-close').addEventListener('click', () => modal.close());
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
-
   // Copy buttons
   $$('[data-copy]').forEach((btn) => {
     btn.addEventListener('click', async () => {
