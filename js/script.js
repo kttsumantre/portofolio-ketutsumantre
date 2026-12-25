@@ -129,6 +129,7 @@
         'modal.open': 'Open Project', 'modal.soon': 'Repository & demo link coming soon',
         'lang.title': 'Languages', 'lang.sub': 'Spoken & written communication',
         'lang.id': 'Native / Fluent', 'lang.en': 'Basic Working Proficiency',
+        'polaroid.title': 'Moments & Highlights', 'polaroid.hint': 'Scroll down to slide · Click to zoom', 'polaroid.view': 'View ↗',
         'toast.copied': 'Copied to clipboard!', 'toast.formErr': 'Please fill in all fields properly.',
         'toast.mail': 'Opening your email app…', 'toast.noteAdded': 'Note posted!'
       },
@@ -141,6 +142,29 @@
       ],
       projects: [
         {
+          t: 'Coffee Shop Web App', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'],
+          img: 'assets/images/coffe-app/coffee-app-1.jpg',
+          images: [
+            'assets/images/coffe-app/coffee-app-1.jpg',
+            'assets/images/coffe-app/coffee-app-2.jpg',
+            'assets/images/coffe-app/coffee-app-3.jpg',
+            'assets/images/coffe-app/coffee-app-4.jpg',
+            'assets/images/coffe-app/coffee-app-5.jpg',
+            'assets/images/coffe-app/coffee-app-6.jpg'
+          ],
+          url: 'https://github.com/kttsumantre/project-pbw-teori-web-coffe.git', mockup: 'coffeeApp',
+          d: 'Dynamic web app for product catalog management, ordering, and relational database storage.',
+          p: ['Product catalog and dynamic ordering workflow', 'MVC architecture for clean, maintainable backend logic', 'Version control and collaboration with Git & GitHub']
+        },
+        {
+          t: 'Cinema Management System', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
+          img: '',
+          images: [],
+          url: '', mockup: 'cinemaApp',
+          d: 'Interactive desktop system for film scheduling, seat selection, and ticket pricing.',
+          p: ['Interactive seat picker and ticket pricing logic', 'Film scheduling structured with OOP principles', 'Clean graphical user interface built with JavaFX']
+        },
+        {
           t: 'Coffee Shop Website', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
           img: 'assets/images/coffe-web/coffee-web-1.jpg',
           images: [
@@ -150,22 +174,6 @@
             'assets/images/coffe-web/coffee-web-4.jpg'
           ],
           url: 'https://github.com/kttsumantre/project-teori-dw-coffebean.git', mockup: 'coffeeWeb',
-          d: 'Responsive coffee shop showcase website built from scratch for desktop and mobile.',
-          p: ['Interactive menu display using semantic HTML5, CSS3 & JS', 'Responsive navigation across desktop and mobile screens']
-        },
-        {
-          t: 'Cinema Management System', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
-          img: 'assets/images/cinema-app-1.jpg',
-          images: ['assets/images/cinema-app-1.jpg', 'assets/images/cinema-app-2.jpg'],
-          url: '', mockup: 'cinemaApp',
-          d: 'Interactive desktop system for film scheduling, seat selection, and ticket pricing.',
-          p: ['Interactive seat picker and ticket pricing logic', 'Film scheduling structured with OOP principles', 'Clean graphical user interface built with JavaFX']
-        },
-        {
-          t: 'Coffee Shop Website', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
-          img: 'assets/images/coffee-web-1.jpg',
-          images: ['assets/images/coffee-web-1.jpg', 'assets/images/coffee-web-2.jpg'],
-          url: '', mockup: 'coffeeWeb',
           d: 'Responsive coffee shop showcase website built from scratch for desktop and mobile.',
           p: ['Interactive menu display using semantic HTML5, CSS3 & JS', 'Responsive navigation across desktop and mobile screens']
         }
@@ -182,11 +190,15 @@
         { tag: 'Annual Event', role: 'Event Chairman', org: 'MAKRAB 2026, UKM KMHD KMUP', period: '2026', desc: 'Directed annual gathering focused on member bonding and solidarity.' }
       ],
       polaroids: [
-        { title: 'Teaching Asst.', sub: '100+ Students', code: 'DSA & OOP', img: 'assets/images/polaroid-1.jpg', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-5deg', off: '10px' },
-        { title: 'IMATIKA 2026', sub: 'Vice Chairman', code: 'LEADERSHIP', img: 'assets/images/polaroid-2.jpg', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
-        { title: 'Techno IT 2026', sub: 'Project Leader', code: 'FLAGSHIP', img: 'assets/images/polaroid-3.jpg', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '14px' },
-        { title: 'PKKMB 2026', sub: 'Event Coordinator', code: 'CAMPUS', img: 'assets/images/polaroid-4.jpg', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '4deg', off: '-4px' },
-        { title: 'MAKRAB 2026', sub: 'Event Chairman', code: 'GATHERING', img: 'assets/images/polaroid-5.jpg', bg: 'linear-gradient(135deg,#6d28d9,#1e1b4b)', rot: '-3deg', off: '8px' }
+        { title: 'Teaching Asst.', sub: '100+ Students', code: 'DSA & OOP', img: 'assets/images/polaroid/polaroid-1.jpg', pos: 'center 75%', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-4deg', off: '8px' },
+        { title: 'IMATIKA 2026', sub: 'Vice Chairman', code: 'LEADERSHIP', img: 'assets/images/polaroid/polaroid-2.jpg', pos: 'center 32%', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
+        { title: 'Techno IT 2026', sub: 'Project Leader', code: 'FLAGSHIP', img: 'assets/images/polaroid/polaroid-3.jpg', pos: 'center 65%', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '10px' },
+        { title: 'PKKMB 2026', sub: 'Event Coordinator', code: 'CAMPUS', img: 'assets/images/polaroid/polaroid-4.jpg', pos: 'center 58%', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '3deg', off: '-5px' },
+        { title: 'MAKRAB 2026', sub: 'Event Chairman', code: 'GATHERING', img: 'assets/images/polaroid/polaroid-5.jpg', pos: 'center 68%', bg: 'linear-gradient(135deg,#6d28d9,#1e1b4b)', rot: '-3deg', off: '6px' },
+        { title: 'Lab Mentoring', sub: 'Computer Lab Class', code: 'PRACTICUM', img: 'assets/images/polaroid/polaroid-6.jpg', pos: 'center 62%', bg: 'linear-gradient(135deg,#0369a1,#0f172a)', rot: '2.5deg', off: '-7px' },
+        { title: 'Career Fest UP ’26', sub: 'Event Committee', code: 'CAREER FEST', img: 'assets/images/polaroid/polaroid-7.jpg', pos: 'center 48%', bg: 'linear-gradient(135deg,#1d4ed8,#1e1b4b)', rot: '-3deg', off: '9px' },
+        { title: 'PKKMB Committee', sub: 'University Orientation', code: 'TEAMWORK', img: 'assets/images/polaroid/polaroid-8.jpg', pos: 'center 58%', bg: 'linear-gradient(135deg,#0f766e,#0f172a)', rot: '2.5deg', off: '-6px' },
+        { title: 'Public Speaking', sub: 'Session Speaker', code: 'SPEAKING', img: 'assets/images/polaroid/polaroid-9.jpg', pos: 'center 55%', bg: 'linear-gradient(135deg,#9333ea,#1e1b4b)', rot: '-2.5deg', off: '7px' }
       ]
     },
     id: {
@@ -220,6 +232,7 @@
         'modal.open': 'Buka Proyek', 'modal.soon': 'Tautan repositori & demo segera tersedia',
         'lang.title': 'Bahasa', 'lang.sub': 'Komunikasi lisan & tulisan',
         'lang.id': 'Aktif / Fasih', 'lang.en': 'Dasar (Basic Working Proficiency)',
+        'polaroid.title': 'Momen & Dokumentasi', 'polaroid.hint': 'Scroll ke bawah untuk geser · Klik foto', 'polaroid.view': 'Lihat ↗',
         'toast.copied': 'Disalin ke clipboard!', 'toast.formErr': 'Mohon lengkapi semua kolom dengan benar.',
         'toast.mail': 'Membuka aplikasi email…', 'toast.noteAdded': 'Komentar ditambahkan!'
       },
@@ -232,6 +245,29 @@
       ],
       projects: [
         {
+          t: 'Aplikasi Web Coffee Shop', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'],
+          img: 'assets/images/coffe-app/coffee-app-1.jpg',
+          images: [
+            'assets/images/coffe-app/coffee-app-1.jpg',
+            'assets/images/coffe-app/coffee-app-2.jpg',
+            'assets/images/coffe-app/coffee-app-3.jpg',
+            'assets/images/coffe-app/coffee-app-4.jpg',
+            'assets/images/coffe-app/coffee-app-5.jpg',
+            'assets/images/coffe-app/coffee-app-6.jpg'
+          ],
+          url: 'https://github.com/kttsumantre/project-pbw-teori-web-coffe.git', mockup: 'coffeeApp',
+          d: 'Aplikasi web dinamis untuk katalog produk, pemesanan, dan basis data relasional.',
+          p: ['Katalog produk dan sistem pemesanan dinamis', 'Arsitektur MVC agar logika backend terstruktur dan rapi', 'Version control dan kolaborasi menggunakan Git & GitHub']
+        },
+        {
+          t: 'Sistem Manajemen Bioskop', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
+          img: '',
+          images: [],
+          url: '', mockup: 'cinemaApp',
+          d: 'Aplikasi desktop interaktif untuk jadwal film, pemilihan kursi, dan harga tiket.',
+          p: ['Pemilihan kursi interaktif dan kalkulasi harga tiket', 'Penjadwalan film dengan prinsip OOP', 'Antarmuka grafis desktop yang rapi menggunakan JavaFX']
+        },
+        {
           t: 'Website Coffee Shop', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
           img: 'assets/images/coffe-web/coffee-web-1.jpg',
           images: [
@@ -241,22 +277,6 @@
             'assets/images/coffe-web/coffee-web-4.jpg'
           ],
           url: 'https://github.com/kttsumantre/project-teori-dw-coffebean.git', mockup: 'coffeeWeb',
-          d: 'Website coffee shop responsif dari awal untuk desktop maupun perangkat mobile.',
-          p: ['Menu interaktif dengan HTML5 semantik, CSS3, dan JavaScript', 'Navigasi responsif untuk berbagai ukuran layar']
-        },
-        {
-          t: 'Sistem Manajemen Bioskop', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
-          img: 'assets/images/cinema-app-1.jpg',
-          images: ['assets/images/cinema-app-1.jpg', 'assets/images/cinema-app-2.jpg'],
-          url: '', mockup: 'cinemaApp',
-          d: 'Aplikasi desktop interaktif untuk jadwal film, pemilihan kursi, dan harga tiket.',
-          p: ['Pemilihan kursi interaktif dan kalkulasi harga tiket', 'Penjadwalan film dengan prinsip OOP', 'Antarmuka grafis desktop yang rapi menggunakan JavaFX']
-        },
-        {
-          t: 'Website Coffee Shop', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
-          img: 'assets/images/coffee-web-1.jpg',
-          images: ['assets/images/coffee-web-1.jpg', 'assets/images/coffee-web-2.jpg'],
-          url: '', mockup: 'coffeeWeb',
           d: 'Website coffee shop responsif dari awal untuk desktop maupun perangkat mobile.',
           p: ['Menu interaktif dengan HTML5 semantik, CSS3, dan JavaScript', 'Navigasi responsif untuk berbagai ukuran layar']
         }
@@ -273,11 +293,15 @@
         { tag: 'Tahunan', role: 'Ketua Pelaksana', org: 'MAKRAB 2026, UKM KMHD KMUP', period: '2026', desc: 'Memimpin kegiatan malam keakraban untuk mempererat solidaritas anggota.' }
       ],
       polaroids: [
-        { title: 'Asisten Praktikum', sub: '100+ Mahasiswa', code: 'DSA & OOP', img: 'assets/images/polaroid-1.jpg', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-5deg', off: '10px' },
-        { title: 'IMATIKA 2026', sub: 'Wakil Ketua', code: 'ORGANISASI', img: 'assets/images/polaroid-2.jpg', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
-        { title: 'Techno IT 2026', sub: 'Ketua Pelaksana', code: 'UNGGULAN', img: 'assets/images/polaroid-3.jpg', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '14px' },
-        { title: 'PKKMB 2026', sub: 'Koordinator Acara', code: 'KAMPUS', img: 'assets/images/polaroid-4.jpg', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '4deg', off: '-4px' },
-        { title: 'MAKRAB 2026', sub: 'Ketua Pelaksana', code: 'TAHUNAN', img: 'assets/images/polaroid-5.jpg', bg: 'linear-gradient(135deg,#6d28d9,#1e1b4b)', rot: '-3deg', off: '8px' }
+        { title: 'Asisten Praktikum', sub: '100+ Mahasiswa', code: 'DSA & OOP', img: 'assets/images/polaroid/polaroid-1.jpg', pos: 'center 75%', bg: 'linear-gradient(135deg,#1d4ed8,#0f172a)', rot: '-4deg', off: '8px' },
+        { title: 'IMATIKA 2026', sub: 'Wakil Ketua', code: 'ORGANISASI', img: 'assets/images/polaroid/polaroid-2.jpg', pos: 'center 32%', bg: 'linear-gradient(135deg,#0f766e,#111827)', rot: '3deg', off: '-8px' },
+        { title: 'Techno IT 2026', sub: 'Ketua Pelaksana', code: 'UNGGULAN', img: 'assets/images/polaroid/polaroid-3.jpg', pos: 'center 65%', bg: 'linear-gradient(135deg,#b45309,#1c1917)', rot: '-2deg', off: '10px' },
+        { title: 'PKKMB 2026', sub: 'Koordinator Acara', code: 'KAMPUS', img: 'assets/images/polaroid/polaroid-4.jpg', pos: 'center 58%', bg: 'linear-gradient(135deg,#be123c,#1f2937)', rot: '3deg', off: '-5px' },
+        { title: 'MAKRAB 2026', sub: 'Ketua Pelaksana', code: 'TAHUNAN', img: 'assets/images/polaroid/polaroid-5.jpg', pos: 'center 68%', bg: 'linear-gradient(135deg,#6d28d9,#1e1b4b)', rot: '-3deg', off: '6px' },
+        { title: 'Kelas Praktikum', sub: 'Pendampingan Lab Komputer', code: 'PRAKTIKUM', img: 'assets/images/polaroid/polaroid-6.jpg', pos: 'center 62%', bg: 'linear-gradient(135deg,#0369a1,#0f172a)', rot: '2.5deg', off: '-7px' },
+        { title: 'Career Fest UP ’26', sub: 'Panitia Acara', code: 'CAREER FEST', img: 'assets/images/polaroid/polaroid-7.jpg', pos: 'center 48%', bg: 'linear-gradient(135deg,#1d4ed8,#1e1b4b)', rot: '-3deg', off: '9px' },
+        { title: 'Panitia PKKMB', sub: 'Orientasi Universitas', code: 'KOLABORASI', img: 'assets/images/polaroid/polaroid-8.jpg', pos: 'center 58%', bg: 'linear-gradient(135deg,#0f766e,#0f172a)', rot: '2.5deg', off: '-6px' },
+        { title: 'Public Speaking', sub: 'Pembicara Sesi', code: 'SPEAKING', img: 'assets/images/polaroid/polaroid-9.jpg', pos: 'center 55%', bg: 'linear-gradient(135deg,#9333ea,#1e1b4b)', rot: '-2.5deg', off: '7px' }
       ]
     }
   };
@@ -315,7 +339,7 @@
     host.innerHTML = data[lang].timeline.map((item, idx) => `
       <article class="num-item">
         <div class="num-circle">${idx + 1}</div>
-        <div class="num-card">
+        <div class="num-card" data-spotlight>
           <div class="num-card-head">
             <h4>${item.role}</h4>
             <span class="num-year mono">${item.period}</span>
@@ -327,22 +351,133 @@
     `).join('');
   }
 
+  // Sticky Scroll-Driven Horizontal Polaroid State
+  const polaroidState = {
+    curX: 0,
+    targetX: 0,
+    maxX: 0,
+    rafId: 0,
+    initialized: false
+  };
+
+  function layoutPolaroidRunway() {
+    const runway = $('#polaroidRunway');
+    const viewport = $('#polaroidViewport');
+    const stage = $('#polaroidStage');
+    if (!runway || !viewport || !stage) return;
+    if (reducedMotion.matches) {
+      runway.style.height = 'auto';
+      polaroidState.maxX = 0;
+      stage.style.transform = '';
+      return;
+    }
+    const maxX = Math.max(0, stage.scrollWidth - viewport.clientWidth);
+    polaroidState.maxX = maxX;
+    runway.style.height = `${Math.round(window.innerHeight + maxX * 1.05)}px`;
+    syncPolaroidScroll(true);
+  }
+
+  function updatePolaroidControls(progress) {
+    const prev = $('#polaroidPrev');
+    const next = $('#polaroidNext');
+    const bar = $('#polaroidProgress');
+    const viewport = $('#polaroidViewport');
+    const stage = $('#polaroidStage');
+    const clamped = Math.min(Math.max(progress, 0), 1);
+    if (prev) prev.disabled = clamped <= 0.01;
+    if (next) next.disabled = polaroidState.maxX <= 4 || clamped >= 0.99;
+    if (bar && viewport && stage) {
+      const thumbPct = polaroidState.maxX > 0
+        ? Math.max(18, Math.round((viewport.clientWidth / stage.scrollWidth) * 100))
+        : 100;
+      bar.style.width = `${thumbPct}%`;
+      bar.style.transform = `translateX(${((100 - thumbPct) / thumbPct) * clamped * 100}%)`;
+    }
+  }
+
+  function renderPolaroidScroll() {
+    polaroidState.rafId = 0;
+    const stage = $('#polaroidStage');
+    if (!stage || reducedMotion.matches) return;
+
+    const delta = polaroidState.targetX - polaroidState.curX;
+    polaroidState.curX += delta * 0.14;
+    if (Math.abs(delta) < 0.25) polaroidState.curX = polaroidState.targetX;
+
+    stage.style.transform = `translate3d(${polaroidState.curX.toFixed(2)}px, 0, 0)`;
+
+    // Subtle physical sway proportional to horizontal scroll speed
+    const sway = Math.max(-2.6, Math.min(2.6, delta * 0.018));
+    stage.style.setProperty('--sway', `${sway.toFixed(2)}deg`);
+
+    const progress = polaroidState.maxX > 0 ? (-polaroidState.curX / polaroidState.maxX) : 1;
+    updatePolaroidControls(progress);
+
+    if (Math.abs(polaroidState.targetX - polaroidState.curX) >= 0.25 || Math.abs(sway) > 0.02) {
+      polaroidState.rafId = requestAnimationFrame(renderPolaroidScroll);
+    } else {
+      stage.style.setProperty('--sway', '0deg');
+    }
+  }
+
+  function syncPolaroidScroll(snap = false) {
+    const runway = $('#polaroidRunway');
+    const stage = $('#polaroidStage');
+    if (!runway || !stage || reducedMotion.matches) return;
+    const rect = runway.getBoundingClientRect();
+    const span = Math.max(runway.offsetHeight - window.innerHeight, 1);
+    const p = Math.min(Math.max(-rect.top / span, 0), 1);
+    polaroidState.targetX = -p * polaroidState.maxX;
+
+    if (snap || !polaroidState.initialized) {
+      polaroidState.curX = polaroidState.targetX;
+      polaroidState.initialized = true;
+      stage.style.transform = `translate3d(${polaroidState.curX.toFixed(2)}px, 0, 0)`;
+      stage.style.setProperty('--sway', '0deg');
+      updatePolaroidControls(p);
+      return;
+    }
+
+    if (!polaroidState.rafId) {
+      polaroidState.rafId = requestAnimationFrame(renderPolaroidScroll);
+    }
+  }
+
   function renderPolaroids() {
     const stage = $('#polaroidStage');
     if (!stage) return;
-    stage.innerHTML = data[lang].polaroids.map((item) => `
-      <figure class="polaroid" style="--rot:${item.rot};--off:${item.off}">
+    const items = data[lang].polaroids;
+    const viewLabel = data[lang].ui['polaroid.view'];
+    const countEl = $('#polaroidCount');
+    if (countEl) countEl.textContent = String(items.length);
+
+    stage.innerHTML = items.map((item, idx) => `
+      <figure class="polaroid" tabindex="0" role="button" data-polaroid="${idx}" style="--rot:${item.rot};--off:${item.off};--pos:${item.pos || 'center center'}" aria-label="${item.title} — ${item.sub}">
         <div class="polaroid-art" style="background:${item.bg}">
           ${item.img
-            ? `<img src="${item.img}" alt="${item.title}" style="width:100%;height:100%;object-fit:cover;display:block;">`
+            ? `<img src="${item.img}" alt="${item.title}" loading="eager" decoding="async" draggable="false">`
             : `<span>${item.code}</span>`}
+          <span class="polaroid-zoom-pill" aria-hidden="true">${viewLabel}</span>
         </div>
-        <figcaption>
-          <strong>${item.title}</strong>
-          <small>${item.sub}</small>
+        <figcaption class="polaroid-meta">
+          <div>
+            <strong>${item.title}</strong>
+            <small>${item.sub}</small>
+          </div>
+          <span class="polaroid-num">${String(idx + 1).padStart(2, '0')}</span>
         </figcaption>
       </figure>
     `).join('');
+
+    requestAnimationFrame(layoutPolaroidRunway);
+  }
+
+  function moveSegIndicator() {
+    const indicator = $('#segIndicator');
+    const activeBtn = $('#segTabs [aria-selected="true"]');
+    if (!indicator || !activeBtn || !activeBtn.offsetWidth) return;
+    indicator.style.left = `${activeBtn.offsetLeft}px`;
+    indicator.style.width = `${activeBtn.offsetWidth}px`;
   }
 
   function renderPortfolio(tab = activeTab, animate = false) {
@@ -353,6 +488,7 @@
 
     $$('[role="tab"]').forEach((btn) => btn.setAttribute('aria-selected', String(btn.dataset.tab === tab)));
     panel.setAttribute('aria-labelledby', `tab-${tab}`);
+    requestAnimationFrame(moveSegIndicator);
 
     if (animate) {
       panel.classList.remove('is-switching');
@@ -361,8 +497,8 @@
     }
 
     if (tab === 'skills') {
-      const cards = dict.skills.map((s) => `
-        <article class="skill-card">
+      const cards = dict.skills.map((s, idx) => `
+        <article class="skill-card" style="--idx:${idx}">
           <div class="skill-top">
             <span class="skill-icon" aria-hidden="true">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${s.icon}</svg>
@@ -375,7 +511,7 @@
       `).join('');
 
       panel.innerHTML = cards + `
-        <article class="skill-card lang-banner">
+        <article class="skill-card lang-banner" style="--idx:${dict.skills.length}">
           <div>
             <h3>${t['lang.title']}</h3>
             <p>${t['lang.sub']}</p>
@@ -387,8 +523,8 @@
         </article>
       `;
     } else if (tab === 'leadership') {
-      panel.innerHTML = `<div class="lead-grid">${dict.leadership.map((l) => `
-        <article class="lead-card">
+      panel.innerHTML = `<div class="lead-grid">${dict.leadership.map((l, idx) => `
+        <article class="lead-card" style="--idx:${idx}">
           <div class="lead-head">
             <span class="lead-tag">${l.tag}</span>
             <span class="lead-year">${l.period}</span>
@@ -399,9 +535,13 @@
         </article>
       `).join('')}</div>`;
     } else {
+      const photoWord = lang === 'id' ? 'Foto' : 'Photos';
       panel.innerHTML = dict.projects.map((p, i) => `
-        <article class="p-card">
-          <div class="p-thumb">${previewHtml(p)}</div>
+        <article class="p-card" style="--idx:${i}">
+          <div class="p-thumb">
+            ${previewHtml(p)}
+            ${p.images && p.images.length > 1 ? `<span class="p-thumb-badge">${p.images.length} ${photoWord}</span>` : ''}
+          </div>
           <span class="p-role">${p.r}</span>
           <h3>${p.t}</h3>
           <p>${p.d}</p>
@@ -411,6 +551,11 @@
               <span>${t['btn.details']}</span>
               <span aria-hidden="true">→</span>
             </button>
+            ${p.url ? `
+              <a class="repo-icon-btn" href="${p.url}" target="_blank" rel="noopener" aria-label="GitHub ${p.t}" title="GitHub Repository">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.1.79-.25.79-.56v-2.01c-3.2.7-3.87-1.36-3.87-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a10.9 10.9 0 0 1 5.77 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.58.23 2.75.12 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.39-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+              </a>
+            ` : ''}
           </div>
         </article>
       `).join('');
@@ -480,9 +625,19 @@
       } catch (_) {}
 
       noteForm.reset();
+      const charCountEl = $('#noteCharCount');
+      if (charCountEl) charCountEl.textContent = '0 / 240';
       renderNotes();
       showToast(data[lang].ui['toast.noteAdded']);
     });
+
+    const nMsg = $('#nMsg');
+    const charCountEl = $('#noteCharCount');
+    if (nMsg && charCountEl) {
+      nMsg.addEventListener('input', () => {
+        charCountEl.textContent = `${nMsg.value.length} / 240`;
+      });
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -510,7 +665,7 @@
   }
 
   /* ------------------------------------------------------------------------
-     Scroll-Zoom Intro, Navbar Pill/Bot & Timeline Illumination
+     Multi-Layer Aesthetic Parallax Intro, Navbar Pill/Bot & Timeline
      ------------------------------------------------------------------------ */
   const menu = $('#menu');
   const burger = $('#burger');
@@ -518,11 +673,121 @@
   const bot = $('#bot');
   const navLinks = $$('#menu a');
   const introStage = $('#home');
+  const introSticky = $('#introSticky');
   const introBg = $('#introBg');
+  const introAtmo = $('#introAtmo');
   const introFg = $('#introFg');
   const introHeadline = $('#introHeadline');
+  const introParticles = $('#introParticles');
+  const introFadeVeil = $('#introFadeVeil');
   const scrollCue = $('#scrollCue');
   const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const finePointer = window.matchMedia('(hover: hover) and (pointer: fine)');
+
+  // Smooth spring/lerp parallax state (scroll + mouse depth)
+  const px = {
+    curP: 0, targetP: 0,
+    curMx: 0, targetMx: 0,
+    curMy: 0, targetMy: 0,
+    rafId: 0,
+    initialized: false
+  };
+
+  function renderHeroParallax() {
+    px.rafId = 0;
+    if (!introStage || reducedMotion.matches) return;
+
+    const ease = 0.095;
+    px.curP += (px.targetP - px.curP) * 0.16;
+    px.curMx += (px.targetMx - px.curMx) * ease;
+    px.curMy += (px.targetMy - px.curMy) * ease;
+
+    const p = px.curP;
+    const mx = px.curMx;
+    const my = px.curMy;
+
+    // Layer 1 & 4: Scenic photo & person cutout locked in exact sync (zero ghosting!)
+    const camScale = 1.04 + p * 0.12;
+    const camX = mx * -10;
+    const camY = my * -6;
+    const camScrollY = -p * 3.2;
+    const camTransform = `translate3d(${camX.toFixed(2)}px, calc(${camScrollY.toFixed(3)}vh + ${camY.toFixed(2)}px), 0) scale(${camScale.toFixed(4)})`;
+    if (introBg) introBg.style.transform = camTransform;
+    if (introFg) introFg.style.transform = camTransform;
+
+    // Layer 2: Atmosphere (sun halo, rays, clouds, shimmer) moves at independent sky depth
+    if (introAtmo) {
+      const atmoX = mx * 16;
+      const atmoY = my * 10;
+      const atmoScrollY = -p * 7.5;
+      const atmoScale = 1 + p * 0.06;
+      introAtmo.style.transform = `translate3d(${atmoX.toFixed(2)}px, calc(${atmoScrollY.toFixed(3)}vh + ${atmoY.toFixed(2)}px), 0) scale(${atmoScale.toFixed(4)})`;
+    }
+
+    // Layer 3: Headline glides downward behind the person's silhouette + subtle 3D cursor shift
+    if (introHeadline) {
+      const headX = mx * 24;
+      const headY = my * 14;
+      const headScrollY = -10 + p * 27;
+      const headScale = 1 - p * 0.09;
+      const rotY = mx * 3.2;
+      const rotX = my * -2.2;
+      const headOpacity = p > 0.56 ? Math.max(0, 1 - (p - 0.56) / 0.34) : 1;
+      introHeadline.style.transform = `translate3d(${headX.toFixed(2)}px, calc(${headScrollY.toFixed(3)}vh + ${headY.toFixed(2)}px), 0) scale(${headScale.toFixed(4)}) rotateY(${rotY.toFixed(2)}deg) rotateX(${rotX.toFixed(2)}deg)`;
+      introHeadline.style.opacity = headOpacity.toFixed(3);
+    }
+
+    // Layer 5: Foreground bokeh particles move fastest for unmistakable depth
+    if (introParticles) {
+      const partX = mx * 38;
+      const partY = my * 24;
+      const partScrollY = -p * 18;
+      introParticles.style.transform = `translate3d(${partX.toFixed(2)}px, calc(${partScrollY.toFixed(3)}vh + ${partY.toFixed(2)}px), 0)`;
+      introParticles.style.opacity = String(Math.max(0, 1 - Math.max(p - 0.55, 0) * 2.2));
+    }
+
+    // Layer 6: Seamless dark ocean fade into #about
+    if (introFadeVeil) {
+      const veil = Math.min(1, Math.max(0, (p - 0.5) / 0.48));
+      introFadeVeil.style.opacity = veil.toFixed(3);
+    }
+
+    if (scrollCue) {
+      const cueOpacity = Math.max(0, 1 - p * 4.5);
+      scrollCue.style.opacity = cueOpacity.toFixed(3);
+      scrollCue.style.transform = `translate3d(0, ${(p * 28).toFixed(1)}px, 0)`;
+    }
+
+    const settled =
+      Math.abs(px.targetP - px.curP) < 0.0005 &&
+      Math.abs(px.targetMx - px.curMx) < 0.0008 &&
+      Math.abs(px.targetMy - px.curMy) < 0.0008;
+
+    if (!settled) {
+      px.rafId = requestAnimationFrame(renderHeroParallax);
+    }
+  }
+
+  function kickParallax() {
+    if (!px.rafId && !reducedMotion.matches) {
+      px.rafId = requestAnimationFrame(renderHeroParallax);
+    }
+  }
+
+  if (introSticky && finePointer.matches && !reducedMotion.matches) {
+    introSticky.addEventListener('pointermove', (e) => {
+      const rect = introSticky.getBoundingClientRect();
+      px.targetMx = ((e.clientX - rect.left) / rect.width - 0.5) * 2;
+      px.targetMy = ((e.clientY - rect.top) / rect.height - 0.5) * 2;
+      kickParallax();
+    }, { passive: true });
+
+    introSticky.addEventListener('pointerleave', () => {
+      px.targetMx = 0;
+      px.targetMy = 0;
+      kickParallax();
+    });
+  }
 
   function movePill(el) {
     if (!el || !pill || !bot || !el.offsetWidth) return;
@@ -535,24 +800,18 @@
     const h = window.innerHeight;
     const y = window.scrollY;
 
-    // 1. Intro fixed framing (no zoom on scroll) + smooth headline & fade transition
+    // 1. Update scroll progress for multi-layer parallax hero
     if (introStage && !reducedMotion.matches) {
       const span = Math.max(introStage.offsetHeight - h, 1);
-      const p = Math.min(Math.max(y / span, 0), 1);
-      const fade = String(1 - Math.max(p - 0.6, 0) * 1.5);
-      introBg.style.transform = 'scale(1)';
-      introBg.style.opacity = fade;
-      if (introFg) {
-        introFg.style.transform = 'scale(1)';
-        introFg.style.opacity = fade;
+      px.targetP = Math.min(Math.max(y / span, 0), 1);
+      if (!px.initialized) {
+        px.curP = px.targetP;
+        px.initialized = true;
       }
-      // Keep headline smoothly placed behind the centered person without zooming the photo
-      introHeadline.style.transform = `translateY(${(1 - p) * 2 - 8}vh)`;
-      introHeadline.style.opacity = String(p > 0.72 ? Math.max(0, 1 - (p - 0.72) / 0.28) : 1);
-      if (scrollCue) scrollCue.style.opacity = String(Math.max(0, 1 - p * 4));
+      kickParallax();
     } else if (introHeadline) {
       introHeadline.style.opacity = '1';
-      introHeadline.style.transform = 'translateY(-6vh)';
+      introHeadline.style.transform = 'translateY(-8vh)';
     }
 
     // 2. Scroll spy & floating pill / robot companion
@@ -569,17 +828,39 @@
     navLinks.forEach((a) => a.classList.toggle('active', a === cur));
     movePill(cur);
 
-    // 3. Light/dark navbar adaptation
-    const portfolio = $('#portfolio');
-    if (portfolio) {
-      document.body.classList.toggle('on-light', portfolio.getBoundingClientRect().top < 90);
+    // 3. Light/dark navbar adaptation + dark-to-light sheet morph + global progress
+    const scrollProgress = $('#scrollProgress');
+    const maxDocScroll = Math.max(document.documentElement.scrollHeight - h, 1);
+    if (scrollProgress) {
+      scrollProgress.style.transform = `scaleX(${Math.min(Math.max(y / maxDocScroll, 0), 1).toFixed(4)})`;
     }
 
-    // 4. Numbered timeline highlight
+    const backToTop = $('#backToTop');
+    if (backToTop) {
+      backToTop.classList.toggle('is-visible', y > h * 0.9);
+    }
+
+    const portfolio = $('#portfolio');
+    if (portfolio) {
+      const pTop = portfolio.getBoundingClientRect().top;
+      document.body.classList.toggle('on-light', pTop < 140);
+    }
+
+    // 4. Numbered timeline highlight & glowing progress fill
+    const timelineEl = $('#timeline');
+    if (timelineEl) {
+      const tlRect = timelineEl.getBoundingClientRect();
+      const tlProgress = Math.min(Math.max((h * 0.68 - tlRect.top) / Math.max(tlRect.height, 1), 0), 1);
+      timelineEl.style.setProperty('--tl-p', tlProgress.toFixed(3));
+    }
     $$('.num-item').forEach((item) => {
       const r = item.getBoundingClientRect();
       item.classList.toggle('is-lit', r.top < h * 0.72 && r.bottom > h * 0.2);
     });
+
+    // 5. Sticky scroll-driven horizontal polaroid gallery
+    syncPolaroidScroll(false);
+    moveSegIndicator();
   }
 
   // Fallback if intro images are not available
@@ -588,21 +869,27 @@
   const introPerson = $('#introPerson');
   if (introPerson) introPerson.addEventListener('error', () => introPerson.remove());
 
-  // Mobile menu toggle
+  // Mobile menu toggle with backdrop & Escape support
+  const navBackdrop = $('#navBackdrop');
+  function setMobileMenu(open) {
+    menu.classList.toggle('open', open);
+    burger.setAttribute('aria-expanded', String(open));
+    if (navBackdrop) navBackdrop.classList.toggle('is-open', open);
+  }
+
   burger.addEventListener('click', (e) => {
     e.stopPropagation();
-    const open = menu.classList.toggle('open');
-    burger.setAttribute('aria-expanded', String(open));
+    setMobileMenu(!menu.classList.contains('open'));
   });
-  navLinks.forEach((a) => a.addEventListener('click', () => {
-    menu.classList.remove('open');
-    burger.setAttribute('aria-expanded', 'false');
-  }));
+  navLinks.forEach((a) => a.addEventListener('click', () => setMobileMenu(false)));
+  if (navBackdrop) navBackdrop.addEventListener('click', () => setMobileMenu(false));
   document.addEventListener('click', (e) => {
     if (menu.classList.contains('open') && !menu.contains(e.target) && !burger.contains(e.target)) {
-      menu.classList.remove('open');
-      burger.setAttribute('aria-expanded', 'false');
+      setMobileMenu(false);
     }
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && menu.classList.contains('open')) setMobileMenu(false);
   });
 
   // Language switcher
@@ -622,19 +909,31 @@
   const modal = $('#modal');
   const modalBody = $('#modalBody');
 
+  let projectSlideGo = null;
+
   function setupModalSlider(slides) {
+    projectSlideGo = null;
     if (!slides || slides.length <= 1) return;
     let current = 0;
     const imgEl = modalBody.querySelector('.slider-img');
+    const backdropEl = modalBody.querySelector('.slider-backdrop');
     const counterEl = modalBody.querySelector('.slider-counter');
     const dots = $$('.slider-dot', modalBody);
 
     function goTo(index) {
       current = (index + slides.length) % slides.length;
-      imgEl.src = slides[current];
+      const nextSrc = slides[current];
+      imgEl.classList.add('is-fading');
+      requestAnimationFrame(() => {
+        imgEl.src = nextSrc;
+        if (backdropEl) backdropEl.src = nextSrc;
+        setTimeout(() => imgEl.classList.remove('is-fading'), 90);
+      });
       if (counterEl) counterEl.textContent = `${current + 1} / ${slides.length}`;
       dots.forEach((d, i) => d.classList.toggle('is-active', i === current));
     }
+
+    projectSlideGo = (step) => goTo(current + step);
 
     const prevBtn = modalBody.querySelector('.slider-prev');
     const nextBtn = modalBody.querySelector('.slider-next');
@@ -654,7 +953,10 @@
     const previewMarkup = slides.length > 0
       ? `
         <div class="modal-slider">
-          <img src="${slides[0]}" alt="${p.t}" class="slider-img">
+          <img src="${slides[0]}" alt="" class="slider-backdrop" aria-hidden="true">
+          <div class="slider-stage">
+            <img src="${slides[0]}" alt="${p.t}" class="slider-img">
+          </div>
           ${slides.length > 1 ? `
             <button type="button" class="slider-btn slider-prev" aria-label="Previous image">‹</button>
             <button type="button" class="slider-btn slider-next" aria-label="Next image">›</button>
@@ -667,6 +969,7 @@
       `
       : previewHtml(p);
 
+    modal.classList.remove('is-polaroid');
     modalBody.innerHTML = `
       <div class="modal-preview">${previewMarkup}</div>
       <div class="modal-content">
@@ -687,10 +990,201 @@
     setupModalSlider(slides);
     modal.showModal();
   });
+
+  // Interactive Sticky Scroll-Driven Polaroid Gallery (3D Hover Tilt, Arrows & Lightbox)
+  const polaroidStage = $('#polaroidStage');
+  const polaroidRunway = $('#polaroidRunway');
+  const polaroidPrev = $('#polaroidPrev');
+  const polaroidNext = $('#polaroidNext');
+  let activePolaroidIdx = -1;
+
+  function openPolaroidLightbox(index) {
+    const items = data[lang].polaroids;
+    if (!items.length) return;
+    activePolaroidIdx = (index + items.length) % items.length;
+    const item = items[activePolaroidIdx];
+
+    modal.classList.add('is-polaroid');
+    modalBody.innerHTML = `
+      <div class="polaroid-lightbox-media">
+        <img src="${item.img}" alt="${item.title}">
+        <button type="button" class="slider-btn slider-prev" aria-label="Previous photo">‹</button>
+        <button type="button" class="slider-btn slider-next" aria-label="Next photo">›</button>
+        <span class="slider-counter">${activePolaroidIdx + 1} / ${items.length}</span>
+      </div>
+      <div class="polaroid-lightbox-bar">
+        <div>
+          <h3>${item.title}</h3>
+          <p>${item.sub}</p>
+        </div>
+        <span class="polaroid-lightbox-tag">${item.code}</span>
+      </div>
+    `;
+
+    const prevBtn = modalBody.querySelector('.slider-prev');
+    const nextBtn = modalBody.querySelector('.slider-next');
+    if (prevBtn) prevBtn.addEventListener('click', () => openPolaroidLightbox(activePolaroidIdx - 1));
+    if (nextBtn) nextBtn.addEventListener('click', () => openPolaroidLightbox(activePolaroidIdx + 1));
+    if (!modal.open) modal.showModal();
+  }
+
+  function stepPolaroidGallery(direction) {
+    if (!polaroidRunway || !polaroidStage) return;
+    if (reducedMotion.matches) {
+      const vp = $('#polaroidViewport');
+      if (vp) vp.scrollBy({ left: direction * 340, behavior: 'smooth' });
+      return;
+    }
+    const runwayTop = polaroidRunway.getBoundingClientRect().top + window.scrollY;
+    const span = Math.max(polaroidRunway.offsetHeight - window.innerHeight, 1);
+    const stepPx = Math.max(280, Math.round(span / 4));
+    const clampedCurrent = Math.min(Math.max(window.scrollY, runwayTop), runwayTop + span);
+    const targetY = Math.min(Math.max(clampedCurrent + direction * stepPx, runwayTop), runwayTop + span);
+    window.scrollTo({ top: targetY, behavior: 'smooth' });
+  }
+
+  if (polaroidStage) {
+    // Subtle 3D tilt on hover per card (desktop fine pointer)
+    if (finePointer.matches && !reducedMotion.matches) {
+      polaroidStage.addEventListener('pointermove', (e) => {
+        const card = e.target.closest('.polaroid');
+        if (!card) return;
+        const r = card.getBoundingClientRect();
+        const nx = (e.clientX - r.left) / r.width - 0.5;
+        const ny = (e.clientY - r.top) / r.height - 0.5;
+        card.style.setProperty('--ry', `${(nx * 12).toFixed(1)}deg`);
+        card.style.setProperty('--rx', `${(-ny * 10).toFixed(1)}deg`);
+      }, { passive: true });
+
+      polaroidStage.addEventListener('pointerout', (e) => {
+        const card = e.target.closest('.polaroid');
+        if (card && !card.contains(e.relatedTarget)) {
+          card.style.setProperty('--ry', '0deg');
+          card.style.setProperty('--rx', '0deg');
+        }
+      });
+    }
+
+    polaroidStage.addEventListener('click', (e) => {
+      const card = e.target.closest('[data-polaroid]');
+      if (card) openPolaroidLightbox(Number(card.dataset.polaroid));
+    });
+
+    polaroidStage.addEventListener('keydown', (e) => {
+      if (e.key !== 'Enter' && e.key !== ' ') return;
+      const card = e.target.closest('[data-polaroid]');
+      if (!card) return;
+      e.preventDefault();
+      openPolaroidLightbox(Number(card.dataset.polaroid));
+    });
+
+    window.addEventListener('resize', layoutPolaroidRunway);
+  }
+
+  if (polaroidPrev) polaroidPrev.addEventListener('click', () => stepPolaroidGallery(-1));
+  if (polaroidNext) polaroidNext.addEventListener('click', () => stepPolaroidGallery(1));
+
+  document.addEventListener('keydown', (e) => {
+    if (!modal.open) return;
+    if (modal.classList.contains('is-polaroid')) {
+      if (e.key === 'ArrowLeft') openPolaroidLightbox(activePolaroidIdx - 1);
+      if (e.key === 'ArrowRight') openPolaroidLightbox(activePolaroidIdx + 1);
+    } else if (projectSlideGo) {
+      if (e.key === 'ArrowLeft') projectSlideGo(-1);
+      if (e.key === 'ArrowRight') projectSlideGo(1);
+    }
+  });
+
   $('.modal-close').addEventListener('click', () => modal.close());
   modal.addEventListener('click', (e) => { if (e.target === modal) modal.close(); });
-  // Copy buttons
+  modal.addEventListener('close', () => {
+    modal.classList.remove('is-polaroid');
+    projectSlideGo = null;
+  });
+
+  // Interactive Spotlight Glow, Portrait Tilt, 3D Folder Tilt & Back-to-Top
+  const backToTopBtn = $('#backToTop');
+  if (backToTopBtn) {
+    backToTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: reducedMotion.matches ? 'auto' : 'smooth' });
+    });
+  }
+
+  if (finePointer.matches && !reducedMotion.matches) {
+    document.addEventListener('pointermove', (e) => {
+      const spot = e.target.closest('[data-spotlight]');
+      if (spot) {
+        const r = spot.getBoundingClientRect();
+        spot.style.setProperty('--mx', `${(e.clientX - r.left).toFixed(1)}px`);
+        spot.style.setProperty('--my', `${(e.clientY - r.top).toFixed(1)}px`);
+      }
+
+      const folder = e.target.closest('.g-folder');
+      if (folder) {
+        const r = folder.getBoundingClientRect();
+        const nx = (e.clientX - r.left) / r.width - 0.5;
+        const ny = (e.clientY - r.top) / r.height - 0.5;
+        folder.style.setProperty('--fry', `${(nx * 10).toFixed(1)}deg`);
+        folder.style.setProperty('--frx', `${(-ny * 8).toFixed(1)}deg`);
+      }
+    }, { passive: true });
+
+    document.addEventListener('pointerout', (e) => {
+      const folder = e.target.closest('.g-folder');
+      if (folder && !folder.contains(e.relatedTarget)) {
+        folder.style.setProperty('--fry', '0deg');
+        folder.style.setProperty('--frx', '0deg');
+      }
+    });
+
+    const portraitWrap = $('#photo');
+    if (portraitWrap) {
+      portraitWrap.addEventListener('pointermove', (e) => {
+        const r = portraitWrap.getBoundingClientRect();
+        const nx = (e.clientX - r.left) / r.width - 0.5;
+        const ny = (e.clientY - r.top) / r.height - 0.5;
+        portraitWrap.style.setProperty('--pry', `${(nx * 8).toFixed(1)}deg`);
+        portraitWrap.style.setProperty('--prx', `${(-ny * 6).toFixed(1)}deg`);
+      }, { passive: true });
+      portraitWrap.addEventListener('pointerleave', () => {
+        portraitWrap.style.setProperty('--pry', '0deg');
+        portraitWrap.style.setProperty('--prx', '0deg');
+      });
+    }
+  }
+
+  // Animated Count-Up Stats when entering view
+  const statsContainer = $('#quickStats');
+  if (statsContainer && !reducedMotion.matches && 'IntersectionObserver' in window) {
+    const statObserver = new IntersectionObserver((entries, obs) => {
+      entries.forEach((en) => {
+        if (!en.isIntersecting) return;
+        $$('[data-count]', statsContainer).forEach((el) => {
+          const target = Number(el.dataset.count);
+          const decimals = Number(el.dataset.decimals || 0);
+          const suffix = el.dataset.suffix || '';
+          const duration = 950;
+          const start = performance.now();
+          function tick(now) {
+            const t = Math.min((now - start) / duration, 1);
+            const eased = 1 - Math.pow(1 - t, 3);
+            const val = target * eased;
+            el.textContent = `${decimals ? val.toFixed(decimals) : Math.round(val)}${suffix}`;
+            if (t < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        });
+        obs.unobserve(en.target);
+      });
+    }, { threshold: 0.35 });
+    statObserver.observe(statsContainer);
+  }
+
+  // Copy buttons with checkmark feedback
+  const checkIconSvg = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>';
   $$('[data-copy]').forEach((btn) => {
+    const origHtml = btn.innerHTML;
+    let resetTimer = null;
     btn.addEventListener('click', async () => {
       try {
         await navigator.clipboard.writeText(btn.dataset.copy);
@@ -702,6 +1196,13 @@
         document.execCommand('copy');
         tmp.remove();
       }
+      btn.classList.add('is-copied');
+      btn.innerHTML = checkIconSvg;
+      clearTimeout(resetTimer);
+      resetTimer = setTimeout(() => {
+        btn.classList.remove('is-copied');
+        btn.innerHTML = origHtml;
+      }, 1600);
       showToast(data[lang].ui['toast.copied']);
     });
   });
@@ -749,8 +1250,298 @@
     $$('.rv').forEach((el) => el.classList.add('in'));
   }
 
+  // Interactive Cursor-Responsive Constellation & Aurora Background Canvases
+  function initInteractiveBackgrounds() {
+    const canvases = $$('.bg-canvas');
+    if (!canvases.length) return;
+
+    const pointer = { x: -9999, y: -9999, active: false };
+    window.addEventListener('pointermove', (e) => {
+      pointer.x = e.clientX;
+      pointer.y = e.clientY;
+      pointer.active = true;
+    }, { passive: true });
+    document.addEventListener('pointerleave', () => {
+      pointer.active = false;
+    });
+
+    const instances = canvases.map((canvas) => {
+      const ctx = canvas.getContext('2d');
+      const isDark = canvas.dataset.bgTheme === 'dark';
+      const host = canvas.parentElement;
+      const state = {
+        canvas, ctx, host, isDark,
+        w: 0, h: 0,
+        visible: false,
+        mx: -9999, my: -9999,
+        nodes: [],
+        ripples: []
+      };
+
+      function seedNodes() {
+        const area = state.w * state.h;
+        const count = Math.max(24, Math.min(68, Math.round(area / 21000)));
+        state.nodes = Array.from({ length: count }, () => {
+          const speed = 0.22 + Math.random() * 0.34;
+          const angle = Math.random() * Math.PI * 2;
+          return {
+            x: Math.random() * state.w,
+            y: Math.random() * state.h,
+            vx: Math.cos(angle) * speed,
+            vy: Math.sin(angle) * speed,
+            ox: 0, oy: 0,
+            r: 1.3 + Math.random() * 1.9,
+            alpha: 0.28 + Math.random() * 0.42,
+            phase: Math.random() * Math.PI * 2
+          };
+        });
+      }
+
+      function resize() {
+        const rect = host.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 2);
+        state.w = Math.max(1, Math.round(rect.width));
+        state.h = Math.max(1, Math.round(rect.height));
+        canvas.width = Math.round(state.w * dpr);
+        canvas.height = Math.round(state.h * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        if (!state.nodes.length || Math.abs(state.nodes.length - Math.round((state.w * state.h) / 21000)) > 14) {
+          seedNodes();
+        }
+      }
+
+      state.resize = resize;
+      resize();
+      return state;
+    });
+
+    // Click ripple across whichever background is under the pointer
+    window.addEventListener('pointerdown', (e) => {
+      if (reducedMotion.matches) return;
+      instances.forEach((st) => {
+        if (!st.visible) return;
+        const r = st.host.getBoundingClientRect();
+        if (e.clientX >= r.left && e.clientX <= r.right && e.clientY >= r.top && e.clientY <= r.bottom) {
+          st.ripples.push({
+            x: e.clientX - r.left,
+            y: e.clientY - r.top,
+            radius: 6,
+            maxRadius: 210,
+            alpha: st.isDark ? 0.42 : 0.28
+          });
+          if (st.ripples.length > 4) st.ripples.shift();
+        }
+      });
+    }, { passive: true });
+
+    let resizeTimer = null;
+    window.addEventListener('resize', () => {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(() => instances.forEach((st) => st.resize()), 120);
+    });
+
+    function drawInstance(st, time, animate) {
+      const { ctx, w, h, isDark, nodes, ripples } = st;
+      ctx.clearRect(0, 0, w, h);
+
+      const rect = st.host.getBoundingClientRect();
+      const inside = pointer.active &&
+        pointer.x >= rect.left - 80 && pointer.x <= rect.right + 80 &&
+        pointer.y >= rect.top - 80 && pointer.y <= rect.bottom + 80;
+
+      if (inside) {
+        const tx = pointer.x - rect.left;
+        const ty = pointer.y - rect.top;
+        if (st.mx < -5000) {
+          st.mx = tx;
+          st.my = ty;
+        } else {
+          st.mx += (tx - st.mx) * 0.14;
+          st.my += (ty - st.my) * 0.14;
+        }
+      } else if (st.mx > -5000) {
+        st.mx = -9999;
+        st.my = -9999;
+      }
+
+      const hasCursor = st.mx > -5000;
+
+      // 1. Soft interactive aurora spotlight following the cursor
+      if (hasCursor) {
+        const glowR = isDark ? 340 : 300;
+        const grad = ctx.createRadialGradient(st.mx, st.my, 0, st.mx, st.my, glowR);
+        if (isDark) {
+          grad.addColorStop(0, 'rgba(47, 107, 255, 0.24)');
+          grad.addColorStop(0.42, 'rgba(56, 189, 248, 0.09)');
+          grad.addColorStop(1, 'rgba(47, 107, 255, 0)');
+        } else {
+          grad.addColorStop(0, 'rgba(47, 107, 255, 0.11)');
+          grad.addColorStop(0.45, 'rgba(56, 189, 248, 0.045)');
+          grad.addColorStop(1, 'rgba(47, 107, 255, 0)');
+        }
+        ctx.fillStyle = grad;
+        ctx.fillRect(0, 0, w, h);
+      }
+
+      // 2. Update nodes (drift + elastic cursor repulsion + ripple push)
+      const cursorRadius = 185;
+      const linkDist = 138;
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        if (animate) {
+          n.x += n.vx;
+          n.y += n.vy;
+          if (n.x < -20) n.x = w + 20;
+          if (n.x > w + 20) n.x = -20;
+          if (n.y < -20) n.y = h + 20;
+          if (n.y > h + 20) n.y = -20;
+
+          let targetOx = 0;
+          let targetOy = 0;
+          if (hasCursor) {
+            const dx = n.x - st.mx;
+            const dy = n.y - st.my;
+            const dist = Math.hypot(dx, dy);
+            if (dist > 0.01 && dist < cursorRadius) {
+              const force = (1 - dist / cursorRadius) * 34;
+              targetOx += (dx / dist) * force;
+              targetOy += (dy / dist) * force;
+            }
+          }
+
+          for (let rIdx = 0; rIdx < ripples.length; rIdx++) {
+            const rp = ripples[rIdx];
+            const dx = n.x - rp.x;
+            const dy = n.y - rp.y;
+            const dist = Math.hypot(dx, dy);
+            const band = Math.abs(dist - rp.radius);
+            if (dist > 0.01 && band < 34) {
+              const push = (1 - band / 34) * 24 * rp.alpha;
+              targetOx += (dx / dist) * push;
+              targetOy += (dy / dist) * push;
+            }
+          }
+
+          n.ox += (targetOx - n.ox) * 0.14;
+          n.oy += (targetOy - n.oy) * 0.14;
+        }
+        n.px = n.x + n.ox;
+        n.py = n.y + n.oy;
+      }
+
+      // 3. Draw constellation lines between neighboring nodes
+      ctx.lineWidth = 1;
+      for (let i = 0; i < nodes.length; i++) {
+        const a = nodes[i];
+        for (let j = i + 1; j < nodes.length; j++) {
+          const b = nodes[j];
+          const dx = a.px - b.px;
+          const dy = a.py - b.py;
+          const dist = Math.hypot(dx, dy);
+          if (dist < linkDist) {
+            let boost = 1;
+            if (hasCursor) {
+              const midDist = Math.hypot((a.px + b.px) * 0.5 - st.mx, (a.py + b.py) * 0.5 - st.my);
+              if (midDist < cursorRadius) boost = 1 + (1 - midDist / cursorRadius) * 2.1;
+            }
+            const op = (1 - dist / linkDist) * (isDark ? 0.16 : 0.13) * boost;
+            ctx.strokeStyle = isDark
+              ? `rgba(125, 211, 252, ${Math.min(0.55, op).toFixed(3)})`
+              : `rgba(47, 107, 255, ${Math.min(0.42, op).toFixed(3)})`;
+            ctx.beginPath();
+            ctx.moveTo(a.px, a.py);
+            ctx.lineTo(b.px, b.py);
+            ctx.stroke();
+          }
+        }
+      }
+
+      // 4. Draw direct luminous links from cursor to nearby nodes + draw nodes
+      for (let i = 0; i < nodes.length; i++) {
+        const n = nodes[i];
+        let near = 0;
+        if (hasCursor) {
+          const dist = Math.hypot(n.px - st.mx, n.py - st.my);
+          if (dist < cursorRadius) {
+            near = 1 - dist / cursorRadius;
+            ctx.strokeStyle = isDark
+              ? `rgba(96, 165, 250, ${(near * 0.42).toFixed(3)})`
+              : `rgba(47, 107, 255, ${(near * 0.3).toFixed(3)})`;
+            ctx.lineWidth = 1.05;
+            ctx.beginPath();
+            ctx.moveTo(st.mx, st.my);
+            ctx.lineTo(n.px, n.py);
+            ctx.stroke();
+          }
+        }
+
+        const pulse = animate ? (0.85 + Math.sin(time * 0.0018 + n.phase) * 0.15) : 1;
+        const radius = n.r + near * 1.9;
+        const alpha = Math.min(1, n.alpha * pulse + near * 0.55);
+        ctx.fillStyle = isDark
+          ? (near > 0.25 ? `rgba(186, 230, 253, ${alpha.toFixed(3)})` : `rgba(147, 180, 251, ${alpha.toFixed(3)})`)
+          : (near > 0.25 ? `rgba(47, 107, 255, ${alpha.toFixed(3)})` : `rgba(100, 116, 139, ${(alpha * 0.65).toFixed(3)})`);
+        ctx.beginPath();
+        ctx.arc(n.px, n.py, radius, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // 5. Draw expanding click ripple rings
+      for (let i = ripples.length - 1; i >= 0; i--) {
+        const rp = ripples[i];
+        rp.radius += 5.2;
+        rp.alpha *= 0.945;
+        if (rp.radius >= rp.maxRadius || rp.alpha < 0.015) {
+          ripples.splice(i, 1);
+          continue;
+        }
+        ctx.strokeStyle = isDark
+          ? `rgba(56, 189, 248, ${rp.alpha.toFixed(3)})`
+          : `rgba(47, 107, 255, ${rp.alpha.toFixed(3)})`;
+        ctx.lineWidth = 1.5;
+        ctx.beginPath();
+        ctx.arc(rp.x, rp.y, rp.radius, 0, Math.PI * 2);
+        ctx.stroke();
+      }
+    }
+
+    if (reducedMotion.matches) {
+      instances.forEach((st) => drawInstance(st, 0, false));
+      return;
+    }
+
+    let rafId = 0;
+    function tick(time) {
+      let anyVisible = false;
+      for (let i = 0; i < instances.length; i++) {
+        if (instances[i].visible) {
+          anyVisible = true;
+          drawInstance(instances[i], time, true);
+        }
+      }
+      rafId = anyVisible ? requestAnimationFrame(tick) : 0;
+    }
+
+    if ('IntersectionObserver' in window) {
+      const bgIo = new IntersectionObserver((entries) => {
+        entries.forEach((en) => {
+          const st = instances.find((item) => item.host.parentElement === en.target);
+          if (st) st.visible = en.isIntersecting;
+        });
+        if (!rafId && instances.some((st) => st.visible)) {
+          rafId = requestAnimationFrame(tick);
+        }
+      }, { rootMargin: '120px 0px' });
+      instances.forEach((st) => bgIo.observe(st.host.parentElement));
+    } else {
+      instances.forEach((st) => { st.visible = true; });
+      rafId = requestAnimationFrame(tick);
+    }
+  }
+
   // Init
   applyLang(lang);
+  initInteractiveBackgrounds();
   window.addEventListener('scroll', onScroll, { passive: true });
   window.addEventListener('resize', onScroll);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(onScroll);
