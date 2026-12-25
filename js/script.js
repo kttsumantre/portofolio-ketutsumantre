@@ -141,12 +141,17 @@
       ],
       projects: [
         {
-          t: 'Coffee Shop Web App', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'],
-          img: 'assets/images/coffee-app-1.jpg',
-          images: ['assets/images/coffee-app-1.jpg', 'assets/images/coffee-app-2.jpg', 'assets/images/coffee-app-3.jpg'],
-          url: '', mockup: 'coffeeApp',
-          d: 'Dynamic web app for product catalog management, ordering, and relational database storage.',
-          p: ['Product catalog and dynamic ordering workflow', 'MVC architecture for clean, maintainable backend logic', 'Version control and collaboration with Git & GitHub']
+          t: 'Coffee Shop Website', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
+          img: 'assets/images/coffe-web/coffee-web-1.jpg',
+          images: [
+            'assets/images/coffe-web/coffee-web-1.jpg',
+            'assets/images/coffe-web/coffee-web-2.jpg',
+            'assets/images/coffe-web/coffee-web-3.jpg',
+            'assets/images/coffe-web/coffee-web-4.jpg'
+          ],
+          url: 'https://github.com/kttsumantre/project-teori-dw-coffebean.git', mockup: 'coffeeWeb',
+          d: 'Responsive coffee shop showcase website built from scratch for desktop and mobile.',
+          p: ['Interactive menu display using semantic HTML5, CSS3 & JS', 'Responsive navigation across desktop and mobile screens']
         },
         {
           t: 'Cinema Management System', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
@@ -227,12 +232,17 @@
       ],
       projects: [
         {
-          t: 'Aplikasi Web Coffee Shop', r: 'Full-Stack Developer', tech: ['Laravel', 'PHP', 'MySQL'],
-          img: 'assets/images/coffee-app-1.jpg',
-          images: ['assets/images/coffee-app-1.jpg', 'assets/images/coffee-app-2.jpg', 'assets/images/coffee-app-3.jpg'],
-          url: '', mockup: 'coffeeApp',
-          d: 'Aplikasi web dinamis untuk katalog produk, pemesanan, dan basis data relasional.',
-          p: ['Katalog produk dan sistem pemesanan dinamis', 'Arsitektur MVC agar logika backend terstruktur dan rapi', 'Version control dan kolaborasi menggunakan Git & GitHub']
+          t: 'Website Coffee Shop', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
+          img: 'assets/images/coffe-web/coffee-web-1.jpg',
+          images: [
+            'assets/images/coffe-web/coffee-web-1.jpg',
+            'assets/images/coffe-web/coffee-web-2.jpg',
+            'assets/images/coffe-web/coffee-web-3.jpg',
+            'assets/images/coffe-web/coffee-web-4.jpg'
+          ],
+          url: 'https://github.com/kttsumantre/project-teori-dw-coffebean.git', mockup: 'coffeeWeb',
+          d: 'Website coffee shop responsif dari awal untuk desktop maupun perangkat mobile.',
+          p: ['Menu interaktif dengan HTML5 semantik, CSS3, dan JavaScript', 'Navigasi responsif untuk berbagai ukuran layar']
         },
         {
           t: 'Sistem Manajemen Bioskop', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
