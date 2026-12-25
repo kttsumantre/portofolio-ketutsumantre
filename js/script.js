@@ -158,11 +158,17 @@
         },
         {
           t: 'Cinema Management System', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
-          img: '',
-          images: [],
-          url: '', mockup: 'cinemaApp',
-          d: 'Interactive desktop system for film scheduling, seat selection, and ticket pricing.',
-          p: ['Interactive seat picker and ticket pricing logic', 'Film scheduling structured with OOP principles', 'Clean graphical user interface built with JavaFX']
+          img: 'assets/images/bioskop-dekstop/bioskop-dekstop-1.png',
+          images: [
+            'assets/images/bioskop-dekstop/bioskop-dekstop-1.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-2.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-3.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-4.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-5.png'
+          ],
+          url: 'https://github.com/kttsumantre/project-si-bioskop.git', mockup: 'cinemaApp',
+          d: 'Interactive desktop system for film scheduling, real-time seat selection, ticketing, and backoffice admin management.',
+          p: ['Interactive studio seat picker and automatic ticket pricing', 'Movie catalog, schedule, and authentication built with OOP principles', 'Admin backoffice dashboard for revenue summary, transactions & film CRUD']
         },
         {
           t: 'Coffee Shop Website', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
@@ -198,7 +204,7 @@
         { title: 'Lab Mentoring', sub: 'Computer Lab Class', code: 'PRACTICUM', img: 'assets/images/polaroid/polaroid-6.jpg', pos: 'center 62%', bg: 'linear-gradient(135deg,#0369a1,#0f172a)', rot: '2.5deg', off: '-7px' },
         { title: 'Career Fest UP ’26', sub: 'Event Committee', code: 'CAREER FEST', img: 'assets/images/polaroid/polaroid-7.jpg', pos: 'center 48%', bg: 'linear-gradient(135deg,#1d4ed8,#1e1b4b)', rot: '-3deg', off: '9px' },
         { title: 'PKKMB Committee', sub: 'University Orientation', code: 'TEAMWORK', img: 'assets/images/polaroid/polaroid-8.jpg', pos: 'center 58%', bg: 'linear-gradient(135deg,#0f766e,#0f172a)', rot: '2.5deg', off: '-6px' },
-        { title: 'Public Speaking', sub: 'Session Speaker', code: 'SPEAKING', img: 'assets/images/polaroid/polaroid-9.jpg', pos: 'center 55%', bg: 'linear-gradient(135deg,#9333ea,#1e1b4b)', rot: '-2.5deg', off: '7px' }
+        { title: 'Public Speaking', sub: 'Session Speaker', code: 'SPEAKING', img: 'assets/images/polaroid/polaroid-9.jpg', pos: 'center 20%', bg: 'linear-gradient(135deg,#9333ea,#1e1b4b)', rot: '-2.5deg', off: '7px' }
       ]
     },
     id: {
@@ -261,11 +267,17 @@
         },
         {
           t: 'Sistem Manajemen Bioskop', r: 'Desktop Developer', tech: ['Java', 'JavaFX'],
-          img: '',
-          images: [],
-          url: '', mockup: 'cinemaApp',
-          d: 'Aplikasi desktop interaktif untuk jadwal film, pemilihan kursi, dan harga tiket.',
-          p: ['Pemilihan kursi interaktif dan kalkulasi harga tiket', 'Penjadwalan film dengan prinsip OOP', 'Antarmuka grafis desktop yang rapi menggunakan JavaFX']
+          img: 'assets/images/bioskop-dekstop/bioskop-dekstop-1.png',
+          images: [
+            'assets/images/bioskop-dekstop/bioskop-dekstop-1.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-2.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-3.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-4.png',
+            'assets/images/bioskop-dekstop/bioskop-dekstop-5.png'
+          ],
+          url: 'https://github.com/kttsumantre/project-si-bioskop.git', mockup: 'cinemaApp',
+          d: 'Aplikasi desktop interaktif untuk katalog film, pemilihan kursi real-time, pemesanan tiket, dan manajemen backoffice admin.',
+          p: ['Pemilihan kursi studio interaktif dan kalkulasi harga tiket otomatis', 'Katalog film, jadwal tayang, dan autentikasi berbasis prinsip OOP', 'Dashboard admin backoffice untuk rekap pendapatan, transaksi & CRUD film']
         },
         {
           t: 'Website Coffee Shop', r: 'Front-End Developer', tech: ['HTML5', 'CSS3', 'JavaScript'],
